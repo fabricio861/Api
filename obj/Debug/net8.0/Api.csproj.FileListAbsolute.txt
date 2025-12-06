@@ -31,3 +31,4 @@ C:\Users\Usuário\Desktop\trabalhos e estudos\Projetos prog\Api\obj\Debug\net8.0
 C:\Users\Usuário\Desktop\trabalhos e estudos\Projetos prog\Api\obj\Debug\net8.0\Api.pdb
 C:\Users\Usuário\Desktop\trabalhos e estudos\Projetos prog\Api\obj\Debug\net8.0\Api.genruntimeconfig.cache
 C:\Users\Usuário\Desktop\trabalhos e estudos\Projetos prog\Api\obj\Debug\net8.0\ref\Api.dll
+C:\Users\Usuário\Desktop\trabalhos e estudos\Projetos prog\Api\obj\Debug\net8.0\Api.sourcelink.json
